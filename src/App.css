@@ -36,3 +36,34 @@
     transform: rotate(360deg);
   }
 }
+/* Custom deep dark background for the whole bar */
+.bg-dark-custom {
+  background-color: #050510; /* Very dark navy/black */
+}
+
+/* Creating the floating effect seen in the image */
+.custom-nav-wrapper {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-left: 1px solid rgba(255, 255, 255, 0.05);
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 0 0 15px 15px; /* Rounded bottom corners */
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: -0.5px;
+}
+
+.nav-link {
+  color: #ffffff !important;
+  font-size: 0.95rem;
+  transition: opacity 0.3s ease;
+}
+
+.nav-link:hover {
+  opacity: 0.7;
+}
+
+.text-primary {
+  color: #7000ff !important; 
+}

@@ -1,0 +1,87 @@
+/* Container and Typography */
+.create-page-container {
+  background-color: #050510;
+  color: #ffffff;
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+.create-page-container h1 {
+  font-size: 2.5rem;          /* Makes it larger and more impactful */
+  font-weight: 800;          /* Ultra-bold for that modern tech look */
+  letter-spacing: -1px;      /* Tighter spacing for a cleaner aesthetic */
+  color: #ffffff;            /* Pure white */
+  margin-bottom: 8px;
+}
+/* Targeting the subtitle */
+.create-page-container p.text-secondary {
+  font-size: 1.1rem;
+  color: #fbfbfb !important; /* A softer slate-gray instead of pure gray */
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+
+/* The Input Form Card */
+.gennova-card {
+  background-color: #11111d;
+  border-radius: 20px;
+  border: 1px solid #222;
+  color: #ffffff;
+}
+
+/* Custom Outlined Buttons for Formats and Styles */
+.btn-outline-custom {
+  color: #ffffff;
+  border: 1px solid #333;
+  border-radius: 50px;
+  padding: 5px 20px;
+  font-size: 0.85rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-outline-custom:hover, 
+.btn-outline-custom.active {
+  border-color: #a855f7;
+  color: #ffffff;
+  background: transparent;
+}
+
+/* The Main Generate Button */
+.btn-generate {
+  background: #a855f7;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: transform 0.1s active;
+}
+
+.btn-generate:hover {
+  background: #9333ea;
+  color: white;
+}
+
+/* The Preview Card with Gradient and Blue Border */
+.preview-card {
+  background: linear-gradient(180deg, #8b0000 0%, #050510 100%);
+  border-radius: 15px;
+  border: 2px solid #00a2ff;
+  min-height: 550px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+}
+
+/* Form Overrides for Dark Theme */
+.create-page-container textarea.form-control {
+  background-color: #0c0c14;
+  color: white;
+  border: 1px solid #333;
+}
+
+.create-page-container textarea.form-control:focus {
+  background-color: #0c0c14;
+  color: white;
+  border-color: #a855f7;
+  box-shadow: none;
+}
